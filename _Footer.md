@@ -1,1 +1,1 @@
-OKBQA Documentation
+OKBQA Documentation v.1.0
